@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/online-book-store/static/css/main.38d83672.css",
+    "main.js": "/online-book-store/static/js/main.31b5891f.js",
+    "static/js/453.17d07e5b.chunk.js": "/online-book-store/static/js/453.17d07e5b.chunk.js",
+    "static/media/technology_book1.jpg": "/online-book-store/static/media/technology_book1.4c82eda97caf59741722.jpg",
+    "static/media/sport_book1.jpg": "/online-book-store/static/media/sport_book1.0e83c33cc1438e2ac51f.jpg",
+    "static/media/business_book1.jpg": "/online-book-store/static/media/business_book1.d1c7d4fb82e5d2dba5bf.jpg",
+    "static/media/technology_book2.jpg": "/online-book-store/static/media/technology_book2.75feae5775e0810683fc.jpg",
+    "static/media/crime_book1.jpg": "/online-book-store/static/media/crime_book1.da31577a72338ef04cbe.jpg",
+    "static/media/business_book2.jpg": "/online-book-store/static/media/business_book2.57517c4e8f0643e73517.jpg",
+    "static/media/sport_book2.jpg": "/online-book-store/static/media/sport_book2.c96d517fa4114316c65c.jpg",
+    "static/media/store.jpg": "/online-book-store/static/media/store.1612cc5e47f73a0d2ed1.jpg",
+    "index.html": "/online-book-store/index.html",
+    "main.38d83672.css.map": "/online-book-store/static/css/main.38d83672.css.map",
+    "main.31b5891f.js.map": "/online-book-store/static/js/main.31b5891f.js.map",
+    "453.17d07e5b.chunk.js.map": "/online-book-store/static/js/453.17d07e5b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38d83672.css",
+    "static/js/main.31b5891f.js"
+  ]
+}
