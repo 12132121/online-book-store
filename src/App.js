@@ -10,7 +10,7 @@ import "./styles/style.css";
 
 function App() {
   return (
-    <Router>
+    <Router basename="/online-book-store">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/books" element={<Books />} />
