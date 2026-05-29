@@ -1,0 +1,197 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d2b48c;
+  color: #5c4033;
+  margin: 0;
+}
+
+header {
+  background-color: #2f5d50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background-color: #5c4033;
+  padding: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  background-color: #d2b48c;
+  color: #5c4033;
+  padding: 5px 10px;
+}
+
+main {
+  width: 85%;
+  margin: auto;
+  padding: 20px 0;
+}
+
+section {
+  background-color: white;
+  border: 2px solid #5c4033;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+h2 {
+  color: #2f5d50;
+  text-align: center;
+}
+
+img {
+  display: block;
+  margin: 10px auto;
+  border: 2px solid #5c4033;
+}
+
+p {
+  text-align: center;
+}
+
+footer {
+  background-color: #2f5d50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.book-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.book-item {
+  width: 200px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+th,
+td {
+  border: 1px solid #5c4033;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #2f5d50;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f5eee6;
+}
+section ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.book-item {
+  width: 200px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.book-item button {
+  margin-top: auto;
+}
+
+@media only screen and (max-width: 600px) {
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+  }
+
+  nav li {
+    margin: 5px 10px;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+    margin: 10px 0;
+  }
+
+  section img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .book-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .book-item {
+    margin-bottom: 25px;
+  }
+
+  table {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  th,
+  td {
+    padding: 5px;
+  }
+}
